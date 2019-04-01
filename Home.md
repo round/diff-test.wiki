@@ -1,1 +1,1 @@
-This is a Huge Test!
+This is a small test of the wiki.
